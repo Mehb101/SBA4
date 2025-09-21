@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="index.js" defer></script>
+    <title>SBA4</title>
+</head>
+<body>
+    <main>
+        <h1>Task Management App</h1>
+        <input type="text" placeholder="Enter Task" id="input">
+        <select name="" id="category">
+            <option disabled selected>Categories</option> 
+            <option value="school">School</option> 
+            <option value="work">Work</option> 
+            <option value="personal">Personal</option>
+        </select>
+        <label for="deadline">Whats the deadline:</label>
+        <input type="date" id="deadline">
+        <select name="" id="status">
+            <option disabled selected>Status</option> 
+            <option value="In-progress">In-progress</option> 
+            <option value="Completed">Completed</option> 
+            <option value="Overdue">Overdue</option>
+        </select>
+        <button id="addBtn">Add Task</button>
+        <div class="search">
+            <!-- <input type="text" id="searchInput" placeholder="Search by task name..."> -->
+             <h3>Filter Tasks:</h3>
+            <select id="filterCategory">
+                <option value="">All Categories</option>
+                <option value="school">School</option>
+                <option value="work">Work</option>
+                <option value="personal">Personal</option>
+            </select>
+            <select id="filterStatus">
+                <option value="">All Status</option>
+                <option value="In-progress">In-progress</option>
+                <option value="Overdue">Overdue</option>
+                <option value="Completed">Completed</option>
+            </select>
+            <button id="searchBtn"> Search</button>
+        </div>
+        <h2>Task List</h2>
+        <ul id="list">
+
+        </ul>
+    </main>
+</body>
+</html>
